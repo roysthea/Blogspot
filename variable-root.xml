@@ -1,7 +1,3 @@
--------------------------
-#   Theme Setting    #
--------------------------
-
 <Variable name="tagline" description="Tagline" type="string" value=""/>
 <Variable name="separator" description="Separator" type="string" value=" - "/>
 <Variable name="description" description="Description" type="string" value=""/>
@@ -97,10 +93,10 @@
 /*
 -----------------------------------------------
 Theme Blogger Roysthea
-Name		: Theme Newspaper
-Version		: 2.9
-Designer	: theme
-Provider    : SR7Themes
+Name		: Newspaper Themes Mobile
+Version		: 0.1
+Designer	: Shobry
+Provider    : Blogger 
 -----------------------------------------------
 */
 
