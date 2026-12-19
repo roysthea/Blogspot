@@ -54,9 +54,6 @@ if (localStorage && localStorage.getItem('theme') === 'dark') { document.documen
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" media="print" onload="if(media!='all')media='all'"/>
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"/></noscript>
 <script src="https://cdn.jsdelivr.net/gh/fontawesome-icon/icon@main/new.js"></script>
-<!-- ROYSTHEA Skin CSS (GitHub CDN) -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/roysthea/ROYSTHEA@main/roysthea-skin.css"/>
-
 <style>
 :root {
 --rd-body: #ededed;
@@ -100,7 +97,6 @@ if (localStorage && localStorage.getItem('theme') === 'dark') { document.documen
 --rd-socket-color: #9fa6ad;
 --rd-popup-bg: #fff;
 }
-
 .dark-mode {
 --rd-body: #121212;
 --rd-body-bg: #121212;
@@ -151,6 +147,8 @@ color: #ffffff !important;
 fill: currentColor !important;
 }
 </style>
+<!-- ROYSTHEA Skin CSS (GitHub CDN) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/roysthea/ROYSTHEA@main/roysthea-skin.css"/>
 </head>
 <body>
 <?php include __DIR__ . '/includes/header.php'; ?>
