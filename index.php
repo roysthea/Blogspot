@@ -1,164 +1,156 @@
 <?php
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+session_start();
 }
 require_once __DIR__ . '/config.php';
-
 $siteTitle     = 'ROYSTHEA DIGITAL';
 $siteTagline   = 'TP77';
 $siteDesc      = 'Toko digital, pulsa, PPOB, dan produk fisik ROYSTHEA77.';
 $canonicalUrl  = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http')
-    . '://' . ($_SERVER['HTTP_HOST'] ?? 'tp77.byethost4.com')
-    . ($_SERVER['REQUEST_URI'] ?? '/index.php');
+. '://' . ($_SERVER['HTTP_HOST'] ?? 'tp77.byethost4.com')
+. ($_SERVER['REQUEST_URI'] ?? '/index.php');
 $themeColor    = '#ededed';
 $bodyClass     = isset($_COOKIE['rd_theme']) && $_COOKIE['rd_theme'] === 'dark' ? 'dark-mode' : '';
 ?>
 <!DOCTYPE html>
 <html lang="id" dir="ltr">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title><?= htmlspecialchars($siteTitle . ' - ' . $siteTagline, ENT_QUOTES, 'UTF-8') ?></title>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title><?= htmlspecialchars($siteTitle . ' - ' . $siteTagline, ENT_QUOTES, 'UTF-8') ?></title>
+<script>
+(function () {
+try {
+var u = location.toString().replace(/\?m=0|&m=0|\?m=1|&m=1/g, '');
+if (u !== location.toString() && window.history && window.history.replaceState) {
+window.history.replaceState({}, document.title, u);
+}
+if (localStorage && localStorage.getItem('theme') === 'dark') { document.documentElement.classList.add('dark-mode');
+}
+} catch (e) {}
+})();
+</script>
+<!-- Primary Meta & Open Graph -->
+<link rel="canonical" href="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta name="author" content="<?= htmlspecialchars($siteTitle . ' Team', ENT_QUOTES, 'UTF-8') ?>"/>
+<meta name="application-name" content="<?= htmlspecialchars($siteTitle, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta name="description" content="<?= htmlspecialchars($siteDesc, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="id_ID"/>
+<meta property="og:site_name" content="<?= htmlspecialchars($siteTitle, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta property="og:title" content="<?= htmlspecialchars($siteTitle . ' - ' . $siteTagline, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta property="og:description" content="<?= htmlspecialchars($siteDesc, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta property="og:url" content="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="<?= htmlspecialchars($siteTitle . ' - ' . $siteTagline, ENT_QUOTES, 'UTF-8') ?>"/>
+<meta name="twitter:description" content="<?= htmlspecialchars($siteDesc, ENT_QUOTES, 'UTF-8') ?>"/>
+<!-- Theme Color -->
+<meta name="theme-color" content="<?= $themeColor ?>"/>
+<meta name="msapplication-TileColor" content="<?= $themeColor ?>"/>
+<meta name="msapplication-navbutton-color" content="<?= $themeColor ?>"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="<?= $themeColor ?>"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<!-- Bootstrap & Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" media="print" onload="if(media!='all')media='all'"/>
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"/></noscript>
+<script src="https://cdn.jsdelivr.net/gh/fontawesome-icon/icon@main/new.js"></script>
+<!-- ROYSTHEA Skin CSS (GitHub CDN) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/roysthea/ROYSTHEA@main/roysthea-skin.css"/>
 
-  <script>
-    (function () {
-      try {
-        var u = location.toString().replace(/\?m=0|&m=0|\?m=1|&m=1/g, '');
-        if (u !== location.toString() && window.history && window.history.replaceState) {
-          window.history.replaceState({}, document.title, u);
-        }
-        if (localStorage && localStorage.getItem('theme') === 'dark') {
-          document.documentElement.classList.add('dark-mode');
-        }
-      } catch (e) {}
-    })();
-  </script>
+<style>
+:root {
+--rd-body: #ededed;
+--rd-body-color: #333333;
+--rd-body-font: normal normal 14px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+--rd-font-sans-serif: system-ui, -apple-system, 'Segoe UI', Helvetica Neue, Arial, Noto Sans, Liberation Sans, sans-serif;
+--rd-header-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Cdefs%3E%3CradialGradient id='bgGrad' cx='50%25' cy='50%25' r='75%25' fx='30%25' fy='30%25'%3E%3Cstop offset='0%25' stop-color='%23FFD700'/%3E%3Cstop offset='35%25' stop-color='%23FF8C00'/%3E%3Cstop offset='70%25' stop-color='%23E65100'/%3E%3Cstop offset='100%25' stop-color='%238B2500'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='url(%23bgGrad)'/%3E%3C/svg%3E");
+--rd-header-dasi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52' viewBox='0 0 60 52'%3E%3Crect width='60' height='52' fill='%232A0845'/%3E%3Cpath d='M30 0 L55 15 L55 45 L30 60 L5 45 L5 15 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpolygon points='30,12 45,21 45,39 30,48 15,39 15,21' fill='%239D4EDD' opacity='0.25'/%3E%3C/svg%3E");
+--rd-header-jass-fill: %23ededed;
+--rd-header-jass-stroke: %23ffffff;
+--rd-header-jass-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,5 C400,60 600,60 1000,5 L1000,100 L0,100 Z' fill='%23ededed'/%3E%3Cpath d='M0,5 C400,60 600,60 1000,5' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E");
+--rd-body-bg: #ffffff;
+--rd-primary: #f67938;
+--rd-heading-color: #000000;
+--rd-heading-link: #000000;
+--rd-heading-hover: #f67938;
+--rd-link-color: #f67938;
+--rd-link-hover: #f46013;
+--rd-blockquote: #f67938;
+--rd-btn-primary: #f67938;
+--rd-btn-primary-hover: #f46013;
+--rd-btn-light-hover: #000000;
+--rd-border-light: #efefef;
+--rd-bg-light: #f3f7f9;
+--rd-archive-bg: #fff;
+--rd-nav-color: #686868;
+--rd-nav-hover: #f67938;
+--rd-nav-selected: #f67938;
+--rd-dropdown-bg: #ffffff;
+--rd-dropdown-color: #686868;
+--rd-dropdown-hover: #f67938;
+--rd-dropdown-selected: #f67938;
+--rd-header-bg: #ffffff;
+--rd-header-color: #686868;
+--rd-header-border: #efefef;
+--rd-footer-bg: #212529;
+--rd-footer-color: #9fa6ad;
+--rd-footer-link: #9fa6ad;
+--rd-footer-border: #323539;
+--rd-socket-bg: #09080c;
+--rd-socket-color: #9fa6ad;
+--rd-popup-bg: #fff;
+}
 
-  <!-- Primary Meta & Open Graph -->
-  <link rel="canonical" href="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta name="author" content="<?= htmlspecialchars($siteTitle . ' Team', ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta name="application-name" content="<?= htmlspecialchars($siteTitle, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta name="description" content="<?= htmlspecialchars($siteDesc, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:locale" content="id_ID"/>
-  <meta property="og:site_name" content="<?= htmlspecialchars($siteTitle, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta property="og:title" content="<?= htmlspecialchars($siteTitle . ' - ' . $siteTagline, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta property="og:description" content="<?= htmlspecialchars($siteDesc, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="<?= htmlspecialchars($siteTitle . ' - ' . $siteTagline, ENT_QUOTES, 'UTF-8') ?>"/>
-  <meta name="twitter:description" content="<?= htmlspecialchars($siteDesc, ENT_QUOTES, 'UTF-8') ?>"/>
-
-  <!-- Theme Color -->
-  <meta name="theme-color" content="<?= $themeColor ?>"/>
-  <meta name="msapplication-TileColor" content="<?= $themeColor ?>"/>
-  <meta name="msapplication-navbutton-color" content="<?= $themeColor ?>"/>
-  <meta name="apple-mobile-web-app-status-bar-style" content="<?= $themeColor ?>"/>
-  <meta name="apple-mobile-web-app-capable" content="yes"/>
-
-  <!-- Bootstrap & Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" media="print" onload="if(media!='all')media='all'"/>
-  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"/></noscript>
-  <script src="https://cdn.jsdelivr.net/gh/fontawesome-icon/icon@main/new.js"></script>
-
-  <!-- ROYSTHEA Skin CSS (GitHub CDN) -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/roysthea/ROYSTHEA@main/roysthea-skin.css"/>
-
-  <style>
-    :root {
-      --rd-body: #ededed;
-      --rd-body-color: #333333;
-      --rd-body-font: normal normal 14px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      --rd-font-sans-serif: system-ui, -apple-system, 'Segoe UI', Helvetica Neue, Arial, Noto Sans, Liberation Sans, sans-serif;
-      --rd-header-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Cdefs%3E%3CradialGradient id='bgGrad' cx='50%25' cy='50%25' r='75%25' fx='30%25' fy='30%25'%3E%3Cstop offset='0%25' stop-color='%23FFD700'/%3E%3Cstop offset='35%25' stop-color='%23FF8C00'/%3E%3Cstop offset='70%25' stop-color='%23E65100'/%3E%3Cstop offset='100%25' stop-color='%238B2500'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='url(%23bgGrad)'/%3E%3C/svg%3E");
-      --rd-header-dasi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52' viewBox='0 0 60 52'%3E%3Crect width='60' height='52' fill='%232A0845'/%3E%3Cpath d='M30 0 L55 15 L55 45 L30 60 L5 45 L5 15 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpolygon points='30,12 45,21 45,39 30,48 15,39 15,21' fill='%239D4EDD' opacity='0.25'/%3E%3C/svg%3E");
-      --rd-header-jass-fill: %23ededed;
-      --rd-header-jass-stroke: %23ffffff;
-      --rd-header-jass-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,5 C400,60 600,60 1000,5 L1000,100 L0,100 Z' fill='%23ededed'/%3E%3Cpath d='M0,5 C400,60 600,60 1000,5' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E");
-      --rd-body-bg: #ffffff;
-      --rd-primary: #f67938;
-      --rd-heading-color: #000000;
-      --rd-heading-link: #000000;
-      --rd-heading-hover: #f67938;
-      --rd-link-color: #f67938;
-      --rd-link-hover: #f46013;
-      --rd-blockquote: #f67938;
-      --rd-btn-primary: #f67938;
-      --rd-btn-primary-hover: #f46013;
-      --rd-btn-light-hover: #000000;
-      --rd-border-light: #efefef;
-      --rd-bg-light: #f3f7f9;
-      --rd-archive-bg: #fff;
-      --rd-nav-color: #686868;
-      --rd-nav-hover: #f67938;
-      --rd-nav-selected: #f67938;
-      --rd-dropdown-bg: #ffffff;
-      --rd-dropdown-color: #686868;
-      --rd-dropdown-hover: #f67938;
-      --rd-dropdown-selected: #f67938;
-      --rd-header-bg: #ffffff;
-      --rd-header-color: #686868;
-      --rd-header-border: #efefef;
-      --rd-footer-bg: #212529;
-      --rd-footer-color: #9fa6ad;
-      --rd-footer-link: #9fa6ad;
-      --rd-footer-border: #323539;
-      --rd-socket-bg: #09080c;
-      --rd-socket-color: #9fa6ad;
-      --rd-popup-bg: #fff;
-    }
-
-    .dark-mode {
-      --rd-body: #121212;
-      --rd-body-bg: #121212;
-      --rd-bg-light: #1e1e1e;
-      --rd-archive-bg: #1a1a1a;
-      --rd-popup-bg: #1a1a1a;
-      --rd-body-color: #e0e0e0;
-      --rd-heading-color: #ffffff;
-      --rd-heading-link: #ffffff;
-      --rd-blockquote: #b0b0b0;
-      --rd-header-bg: #1a1a1a;
-      --rd-header-color: #ffffff;
-      --rd-nav-color: #e0e0e0;
-      --rd-nav-hover: #bb86fc;
-      --rd-nav-selected: #bb86fc;
-      --rd-dropdown-bg: #242424;
-      --rd-dropdown-color: #ffffff;
-      --rd-dropdown-hover: #333333;
-      --rd-dropdown-selected: #bb86fc;
-      --rd-footer-bg: #1a1a1a;
-      --rd-footer-color: #b0b0b0;
-      --rd-footer-link: #ffffff;
-      --rd-socket-bg: #111111;
-      --rd-socket-color: #888888;
-      --rd-border-light: #2d2d2d;
-      --rd-header-border: #2d2d2d;
-      --rd-footer-border: #2d2d2d;
-      --rd-btn-primary: #bb86fc;
-      --rd-btn-primary-hover: #3700b3;
-      --rd-btn-light-hover: #ffffff;
-      --rd-primary: #bb86fc;
-      --rd-heading-hover: #bb86fc;
-      --rd-link-color: #bb86fc;
-      --rd-link-hover: #ffffff;
-      --rd-header-jass-fill: %231a1a1a;
-      --rd-header-jass-stroke: %232d2d2d;
-      --rd-header-jass-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,5 C400,60 600,60 1000,5 L1000,100 L0,100 Z' fill='%231a1a1a'/%3E%3Cpath d='M0,5 C400,60 600,60 1000,5' fill='none' stroke='%232d2d2d' stroke-width='4'/%3E%3C/svg%3E");
-    }
-
-    #header-main,
-    .header-navigation,
-    #LinkList1 {
-      display: flex !important;
-      flex-wrap: wrap !important;
-      justify-content: center !important;
-      width: 100% !important;
-      margin: 5px 0 !important;
-      color: #ffffff !important;
-      fill: currentColor !important;
-    }
-  </style>
+.dark-mode {
+--rd-body: #121212;
+--rd-body-bg: #121212;
+--rd-bg-light: #1e1e1e;
+--rd-archive-bg: #1a1a1a;
+--rd-popup-bg: #1a1a1a;
+--rd-body-color: #e0e0e0;
+--rd-heading-color: #ffffff;
+--rd-heading-link: #ffffff;
+--rd-blockquote: #b0b0b0;
+--rd-header-bg: #1a1a1a;
+--rd-header-color: #ffffff;
+--rd-nav-color: #e0e0e0;
+--rd-nav-hover: #bb86fc;
+--rd-nav-selected: #bb86fc;
+--rd-dropdown-bg: #242424;
+--rd-dropdown-color: #ffffff;
+--rd-dropdown-hover: #333333;
+--rd-dropdown-selected: #bb86fc;
+--rd-footer-bg: #1a1a1a;
+--rd-footer-color: #b0b0b0;
+--rd-footer-link: #ffffff;
+--rd-socket-bg: #111111;
+--rd-socket-color: #888888;
+--rd-border-light: #2d2d2d;
+--rd-header-border: #2d2d2d;
+--rd-footer-border: #2d2d2d;
+--rd-btn-primary: #bb86fc;
+--rd-btn-primary-hover: #3700b3;
+--rd-btn-light-hover: #ffffff;
+--rd-primary: #bb86fc;
+--rd-heading-hover: #bb86fc;
+--rd-link-color: #bb86fc;
+--rd-link-hover: #ffffff;
+--rd-header-jass-fill: %231a1a1a;
+--rd-header-jass-stroke: %232d2d2d;
+--rd-header-jass-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,5 C400,60 600,60 1000,5 L1000,100 L0,100 Z' fill='%231a1a1a'/%3E%3Cpath d='M0,5 C400,60 600,60 1000,5' fill='none' stroke='%232d2d2d' stroke-width='4'/%3E%3C/svg%3E");
+}
+#header-main,
+.header-navigation,
+#LinkList1 {
+display: flex !important;
+flex-wrap: wrap !important;
+justify-content: center !important;
+width: 100% !important;
+margin: 5px 0 !important;
+color: #ffffff !important;
+fill: currentColor !important;
+}
+</style>
 </head>
 <body>
 <?php include __DIR__ . '/includes/header.php'; ?>
