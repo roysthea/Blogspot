@@ -1,0 +1,930 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='UTF-8'/>
+  <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+  <title><data:blog.pageTitle/></title>
+  <b:include data='blog' name='all-head-content'/>
+  <script type='text/javascript'>
+  //<![CDATA[
+  (function () {
+    try {
+      if (localStorage && localStorage.getItem('rd_theme') === 'dark') {
+        document.documentElement.classList.add('dark-mode');
+      }
+    } catch (e) {}
+  })();
+  //]]>
+  </script>
+
+  <b:skin><![CDATA[
+/*
+-----------------------------------------------
+Blogger Template Style
+Name:     ROYSTHEA77 Storefront
+Designer: Roysthea Digital
+Version:  1.0 (2026)
+-----------------------------------------------
+*/
+
+:root {
+  --rd-bg: #ededed;
+  --rd-surface: #ffffff;
+  --rd-surface-soft: #f8fafc;
+  --rd-text: #0f172a;
+  --rd-muted: #64748b;
+  --rd-border: rgba(15, 23, 42, 0.08);
+  --rd-accent: #f97316;
+  --rd-green: #16a34a;
+  --rd-green-dark: #0f7a1d;
+}
+
+html.dark-mode {
+  --rd-bg: #121212;
+  --rd-surface: #1e1e1e;
+  --rd-surface-soft: #121212;
+  --rd-text: #f3f4f6;
+  --rd-muted: #a1a1aa;
+  --rd-border: rgba(255, 255, 255, 0.1);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--rd-bg);
+  color: var(--rd-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+/* === Topbar Capsule === */
+.rd-topbar-wrap {
+  padding: 10px 16px 0;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.rd-topbar-ref {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 47px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+html.dark-mode .rd-topbar-ref {
+  background: rgba(30, 30, 30, 0.9);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+.rd-logo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  background: #fff;
+  flex: 0 0 37px;
+  text-decoration: none;
+}
+html.dark-mode .rd-logo-btn {
+  background: #242424;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+.rd-search-form {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+html.dark-mode .rd-search-form {
+  background: #242424;
+  box-shadow: none;
+}
+.rd-search-form svg {
+  width: 17px;
+  height: 17px;
+  color: #6b7280;
+  flex: 0 0 17px;
+}
+.rd-search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 12.5px;
+  color: var(--rd-text);
+}
+.rd-theme-btn {
+  width: 37px;
+  height: 37px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: #fff;
+  color: #0f172a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: 0 0 37px;
+  padding: 0;
+}
+html.dark-mode .rd-theme-btn {
+  background: #242424;
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #fbbf24;
+}
+
+/* === Hero Banner Oranye === */
+.rd-hero-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 12px 11px 0;
+}
+#header {
+  position: relative;
+  overflow: hidden;
+  border-radius: 25px 25px 0 0;
+  padding: 28px 18px 34px;
+  background:
+    radial-gradient(circle at 22% 28%, rgba(255, 230, 120, 0.9), rgba(255, 165, 0, 0) 48%),
+    linear-gradient(125deg, #f97316 0%, #fb923c 35%, #ea580c 70%, #f59e0b 100%);
+  text-align: center;
+}
+.rd-hero-inner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-decoration: none;
+  max-width: 100%;
+}
+.rd-hero-text {
+  text-align: left;
+}
+.rd-hero-title {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  color: #1f2937;
+  line-height: 1.15;
+}
+.rd-hero-title span { color: #007700; }
+.rd-hero-tag {
+  margin: 3px 0 0;
+  font-size: 11px;
+  font-style: italic;
+  color: #27272a;
+}
+
+/* === Pita Ungu (header-dasi) === */
+.header-dasi {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  margin: -10px 0 0;
+  padding: 8px 12px 14px;
+  border-radius: 14px 14px 0 0;
+  background-color: #2e1065;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(168, 85, 247, 0.16) 0 18px, transparent 18px 54px),
+    linear-gradient(135deg, #2e1065 0%, #4c1d95 55%, #3b0764 100%);
+  overflow: hidden;
+}
+.rd-dasi-rand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.rd-dasi-rand.is-switching {
+  opacity: 0;
+  transform: translateY(3px);
+}
+.rd-dasi-head {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: 100%;
+}
+.rd-dasi-icon { font-size: 13px; line-height: 1; }
+.rd-dasi-title {
+  color: #ffb347;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rd-dasi-excerpt {
+  display: block;
+  max-width: 100%;
+  color: #ffffff;
+  font-size: 12px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* === Lengkungan Bawah SVG (header-jass) === */
+.header-jass {
+  position: relative;
+  z-index: 21;
+  height: 24px;
+  margin-top: -16px;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,0 C400,100 600,100 1000,0 L1000,100 L0,100 Z' fill='%23ededed'/%3E%3Cpath d='M0,0 C400,100 600,100 1000,0' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E");
+}
+html.dark-mode .header-jass {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,0 C400,100 600,100 1000,0 L1000,100 L0,100 Z' fill='%23121212'/%3E%3Cpath d='M0,0 C400,100 600,100 1000,0' fill='none' stroke='%232d2d2d' stroke-width='4'/%3E%3C/svg%3E");
+}
+
+/* === Container Utama === */
+.rd-main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 10px 12px 110px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rd-card {
+  background: var(--rd-surface);
+  border: 1px solid var(--rd-border);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+html.dark-mode .rd-card { box-shadow: none; }
+
+.rd-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.rd-card-head h2, .rd-section-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--rd-text);
+}
+.rd-head-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  color: var(--rd-muted);
+  font-size: 24px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+/* === Grid Kategori 3x4 === */
+.rd-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 8px;
+}
+.rd-cat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+.rd-cat-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.09);
+}
+.rd-cat-label {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--rd-text);
+  text-align: center;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* === Spesial cuma buat kamu === */
+.rd-special-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.rd-special-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--rd-surface);
+  border: 1px solid var(--rd-border);
+  border-radius: 16px;
+  padding: 12px;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+html.dark-mode .rd-special-card { box-shadow: none; }
+.rd-special-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.rd-special-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.rd-special-title { font-size: 13px; font-weight: 700; color: var(--rd-text); }
+.rd-special-sub { font-size: 11.5px; color: var(--rd-muted); margin-top: 2px; }
+
+/* === Daftar Postingan / Grid Artikel === */
+.rd-posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.rd-post-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--rd-surface-soft);
+  border: 1px solid var(--rd-border);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+}
+.rd-post-thumb {
+  aspect-ratio: 16 / 10;
+  background: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+html.dark-mode .rd-post-thumb { background: #27272a; }
+.rd-post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.rd-post-body { padding: 10px; }
+.rd-post-title {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--rd-text);
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.rd-post-meta {
+  font-size: 11px;
+  color: var(--rd-muted);
+}
+
+/* === Halaman Baca Artikel Tunggal === */
+.rd-article-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.rd-article-meta {
+  font-size: 12px;
+  color: var(--rd-muted);
+  margin-bottom: 14px;
+}
+.rd-article-content {
+  font-size: 14.5px;
+  line-height: 1.7;
+  word-wrap: break-word;
+}
+.rd-article-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.rd-labels-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+}
+.rd-label-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--rd-surface-soft);
+  border: 1px solid var(--rd-border);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Pager */
+.blog-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 12.5px;
+}
+.blog-pager a {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--rd-surface-soft);
+  border: 1px solid var(--rd-border);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* === Footer Dock Melengkung Ikon RD === */
+.rd-footer-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  pointer-events: none;
+}
+.rd-footer-arch {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto;
+  height: 64px;
+  padding: 0 12px env(safe-area-inset-bottom, 0px);
+  display: grid;
+  grid-template-columns: 1fr 1fr 92px 1fr 1fr;
+  align-items: center;
+  background: var(--rd-surface);
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -4px 18px rgba(15, 23, 42, 0.08);
+  pointer-events: auto;
+}
+.rd-footer-arch::before {
+  content: "";
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 112px;
+  height: 36px;
+  background: var(--rd-surface);
+  border-radius: 999px 999px 0 0;
+  box-shadow: 0 -4px 12px rgba(15, 23, 42, 0.06);
+  z-index: 0;
+}
+html.dark-mode .rd-footer-arch,
+html.dark-mode .rd-footer-arch::before {
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.45);
+}
+.rd-footer-link {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: var(--rd-muted);
+  font-size: 10.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.rd-footer-link.active { color: #16a34a; }
+.rd-footer-center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  margin-top: -26px;
+}
+.rd-footer-rd-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 44px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--rd-green-dark), var(--rd-green));
+  border: 4px solid var(--rd-surface);
+  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.32);
+}
+.rd-footer-rd-badge {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 360px) {
+  .rd-cat-icon { width: 44px; height: 44px; border-radius: 12px; }
+  .rd-cat-label { font-size: 10.5px; }
+}
+  ]]></b:skin>
+</head>
+<body>
+
+  <!-- Topbar Capsule -->
+  <div class='rd-topbar-wrap'>
+    <div class='rd-topbar-ref'>
+      <a class='rd-logo-btn' expr:href='data:blog.homepageUrl' expr:title='data:blog.title'>
+        <svg aria-label='RD' height='22' viewBox='0 0 36 24' width='26' xmlns='http://www.w3.org/2000/svg'>
+          <text font-family='Arial, Helvetica, sans-serif' font-size='18' font-weight='900' x='2' y='19'>
+            <tspan fill='#dc2626'>R</tspan><tspan fill='#16a34a'>D</tspan>
+          </text>
+        </svg>
+      </a>
+      <form action='/search' class='rd-search-form' method='get' role='search'>
+        <svg fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.2' viewBox='0 0 24 24'>
+          <circle cx='11' cy='11' r='7'/>
+          <line x1='20' x2='16.5' y1='20' y2='16.5'/>
+        </svg>
+        <input class='rd-search-input' name='q' placeholder='Cari pulsa, artikel, produk..' type='search'/>
+      </form>
+      <button aria-label='Mode gelap' class='rd-theme-btn' id='rdThemeToggle' type='button'>
+        <svg fill='none' height='18' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='18'>
+          <path d='M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z'/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Hero Banner + Pita Ungu (header-dasi) + Lengkungan SVG (header-jass) -->
+  <div class='rd-hero-wrap'>
+    <header id='header'>
+      <a class='rd-hero-inner' expr:href='data:blog.homepageUrl'>
+        <svg fill='none' height='46' viewBox='0 0 65 55' width='56' xmlns='http://www.w3.org/2000/svg'>
+          <g fill='none' stroke='#ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3'>
+            <path d='M6 48 H31 L41 33 H21 Z'/>
+            <path d='M26 33 L41 13 L56 28'/>
+            <path d='M56 28 L51 38'/>
+          </g>
+        </svg>
+        <div class='rd-hero-text'>
+          <h1 class='rd-hero-title'>ROYSTHEA<span>77</span></h1>
+          <p class='rd-hero-tag'>Menembus Malam, Menjemput Siang</p>
+        </div>
+      </a>
+    </header>
+
+    <div class='header-dasi'>
+      <a class='rd-dasi-rand' data-duration='5000' expr:href='data:blog.homepageUrl' id='rdDasiTicker'>
+        <span class='rd-dasi-head'>
+          <span aria-hidden='true' class='rd-dasi-icon' id='rdDasiIcon'>&#128204;</span>
+          <span class='rd-dasi-title' id='rdDasiTitle'>Selamat Datang di <data:blog.title/></span>
+        </span>
+        <span class='rd-dasi-excerpt' id='rdDasiExcerpt'>Menampilkan artikel &amp; promo terbaru otomatis....</span>
+      </a>
+    </div>
+    <div class='header-jass'/>
+  </div>
+
+  <!-- Main Content -->
+  <main class='rd-main'>
+    <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <!-- 1. Kategori & Produk (3x4, Semua di kanan bawah) -->
+      <section class='rd-card'>
+        <div class='rd-card-head'>
+          <h2>Kategori &amp; Produk</h2>
+          <a aria-label='Lihat semua' class='rd-head-chevron' href='/search'>&#8250;</a>
+        </div>
+        <div class='rd-cat-grid'>
+          <a class='rd-cat-item' href='/search/label/Pulsa'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#3b82f6,#60a5fa)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><rect height='20' rx='2' width='12' x='6' y='2'/><path d='M12 18h.01'/></svg></span>
+            <span class='rd-cat-label'>Pulsa</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Paket%20Data'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#06b6d4,#22d3ee)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><path d='M5 12.55a11 11 0 0 1 14.08 0'/><path d='M1.42 9a16 16 0 0 1 21.16 0'/><path d='M8.53 16.11a6 6 0 0 1 6.95 0'/><circle cx='12' cy='20' r='1'/></svg></span>
+            <span class='rd-cat-label'>Paket Data</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/E-Wallet'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#10b981,#34d399)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><rect height='14' rx='2' width='20' x='2' y='5'/><path d='M16 12h2'/></svg></span>
+            <span class='rd-cat-label'>E-Wallet</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Token%20PLN'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#f59e0b,#facc15)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/></svg></span>
+            <span class='rd-cat-label'>Token PLN</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Game'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#8b5cf6,#c084fc)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><rect height='12' rx='4' width='20' x='2' y='6'/><path d='M6 12h4M8 10v4M15 11h.01M18 13h.01'/></svg></span>
+            <span class='rd-cat-label'>Game</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Aksesoris'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#f43f5e,#fb7185)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><path d='M3 18v-6a9 9 0 0 1 18 0v6'/><path d='M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z'/></svg></span>
+            <span class='rd-cat-label'>Aksesoris</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Merchandise'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#d97706,#fbbf24)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><path d='M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z'/><line x1='3' x2='21' y1='6' y2='6'/><path d='M16 10a4 4 0 0 1-8 0'/></svg></span>
+            <span class='rd-cat-label'>Merchandise</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Voucher'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#ec4899,#f472b6)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><path d='M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z'/></svg></span>
+            <span class='rd-cat-label'>Voucher</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/BPJS'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#14b8a6,#2dd4bf)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z'/><path d='M12 8v8M8 12h8'/></svg></span>
+            <span class='rd-cat-label'>BPJS</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/PDAM'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#0ea5e9,#38bdf8)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><path d='M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z'/></svg></span>
+            <span class='rd-cat-label'>PDAM</span>
+          </a>
+          <a class='rd-cat-item' href='/search/label/Internet'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#6366f1,#818cf8)'><svg fill='none' height='24' stroke='#fff' stroke-width='2' viewBox='0 0 24 24' width='24'><circle cx='12' cy='12' r='10'/><path d='M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z'/></svg></span>
+            <span class='rd-cat-label'>Internet</span>
+          </a>
+          <a class='rd-cat-item' href='/search'>
+            <span class='rd-cat-icon' style='background:linear-gradient(135deg,#f97316,#fb923c)'><svg fill='none' height='24' stroke='#fff' stroke-width='2.2' viewBox='0 0 24 24' width='24'><rect height='6' rx='1.5' width='6' x='4' y='4'/><rect height='6' rx='1.5' width='6' x='14' y='4'/><rect height='6' rx='1.5' width='6' x='4' y='14'/><rect height='6' rx='1.5' width='6' x='14' y='14'/></svg></span>
+            <span class='rd-cat-label'>Semua</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Spesial cuma buat kamu -->
+      <section>
+        <h2 class='rd-section-title' style='padding:0 2px;'>Spesial cuma buat kamu</h2>
+        <div class='rd-special-grid'>
+          <a class='rd-special-card' href='/search/label/Promo'>
+            <div class='rd-special-top'>
+              <span class='rd-special-icon' style='background:linear-gradient(135deg,#4338ca,#3b82f6);color:#67e8f9'>
+                <svg fill='none' height='22' stroke='currentColor' stroke-width='2' viewBox='0 0 24 24' width='22'><circle cx='12' cy='12' r='9'/><path d='M3 12h18M12 3a13 13 0 0 1 3.5 9A13 13 0 0 1 12 21a13 13 0 0 1-3.5-9A13 13 0 0 1 12 3z'/></svg>
+              </span>
+              <span style='color:var(--rd-muted);font-size:20px;line-height:1;'>&#8250;</span>
+            </div>
+            <div class='rd-special-title'>Ambil GRATIS Biaya</div>
+            <div class='rd-special-sub'>Pembayaran PayPal (USD)</div>
+          </a>
+          <a class='rd-special-card' href='/search/label/Tutorial'>
+            <div class='rd-special-top'>
+              <span class='rd-special-icon' style='background:linear-gradient(135deg,#0284c7,#06b6d4);color:#fff'>
+                <svg fill='none' height='22' stroke='currentColor' stroke-width='2' viewBox='0 0 24 24' width='22'><rect height='6' rx='1' width='6' x='4' y='4'/><rect height='6' rx='1' width='6' x='14' y='4'/><rect height='6' rx='1' width='6' x='4' y='14'/><path d='M14 14h3v3h-3zM20 14v6h-3'/></svg>
+              </span>
+              <span style='color:var(--rd-muted);font-size:20px;line-height:1;'>&#8250;</span>
+            </div>
+            <div class='rd-special-title'>Transaksi Online</div>
+            <div class='rd-special-sub'>QRIS &amp; Tripay 24 Jam</div>
+          </a>
+        </div>
+      </section>
+    </b:if>
+
+    <!-- 3. Artikel / Postingan Blog -->
+    <b:section class='main' id='main' showaddelement='yes'>
+      <b:widget id='Blog1' locked='true' title='Postingan Blog' type='Blog'>
+        <b:includable id='main' var='top'>
+          <b:if cond='data:blog.pageType == &quot;item&quot;'>
+            <b:loop values='data:posts' var='post'>
+              <article class='rd-card'>
+                <h1 class='rd-article-title'><data:post.title/></h1>
+                <div class='rd-article-meta'><data:post.dateHeader/> &#8226; <data:post.author/></div>
+                <div class='rd-article-content'><data:post.body/></div>
+                <b:if cond='data:post.labels'>
+                  <div class='rd-labels-row'>
+                    <b:loop values='data:post.labels' var='label'>
+                      <a class='rd-label-pill' expr:href='data:label.url'><data:label.name/></a>
+                    </b:loop>
+                  </div>
+                </b:if>
+              </article>
+            </b:loop>
+            <b:include name='nextprev'/>
+          <b:else/>
+            <b:if cond='data:blog.pageType == &quot;static_page&quot;'>
+              <b:loop values='data:posts' var='post'>
+                <article class='rd-card'>
+                  <h1 class='rd-article-title'><data:post.title/></h1>
+                  <div class='rd-article-content'><data:post.body/></div>
+                </article>
+              </b:loop>
+            <b:else/>
+              <section class='rd-card'>
+                <div class='rd-card-head'>
+                  <h2>Artikel &amp; Produk Terbaru</h2>
+                  <a class='rd-head-chevron' href='/search'>&#8250;</a>
+                </div>
+                <div class='rd-posts-grid'>
+                  <b:loop values='data:posts' var='post'>
+                    <a class='rd-post-card' expr:href='data:post.url'>
+                      <div class='rd-post-thumb'>
+                        <b:if cond='data:post.firstImageUrl'>
+                          <img expr:alt='data:post.title' expr:src='data:post.firstImageUrl'/>
+                        <b:else/>
+                          <svg fill='none' height='28' stroke='#64748b' stroke-width='1.7' viewBox='0 0 24 24' width='28'>
+                            <path d='M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z'/>
+                            <polyline points='3.27 6.96 12 12.01 20.73 6.96'/>
+                            <line x1='12' x2='12' y1='22.08' y2='12'/>
+                          </svg>
+                        </b:if>
+                      </div>
+                      <div class='rd-post-body'>
+                        <h3 class='rd-post-title'><data:post.title/></h3>
+                        <div class='rd-post-meta'><data:post.dateHeader/></div>
+                      </div>
+                    </a>
+                  </b:loop>
+                </div>
+                <b:include name='nextprev'/>
+              </section>
+            </b:if>
+          </b:if>
+        </b:includable>
+        <b:includable id='nextprev'>
+          <div class='blog-pager'>
+            <div>
+              <b:if cond='data:newerPageUrl'>
+                <a expr:href='data:newerPageUrl'>&#8592; Baru</a>
+              </b:if>
+            </div>
+            <div>
+              <b:if cond='data:olderPageUrl'>
+                <a expr:href='data:olderPageUrl'>Lama &#8594;</a>
+              </b:if>
+            </div>
+          </div>
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </main>
+
+  <!-- Curved Footer Dock dengan Ikon RD -->
+  <nav aria-label='Navigasi Bawah' class='rd-footer-dock'>
+    <div class='rd-footer-arch'>
+      <a class='rd-footer-link active' expr:href='data:blog.homepageUrl'>
+        <svg fill='none' height='21' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='21'><path d='M3 10.5L12 3l9 7.5'/><path d='M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5'/></svg>
+        <span>Home</span>
+      </a>
+      <a class='rd-footer-link' href='/search/label/Pulsa'>
+        <svg fill='none' height='21' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='21'><rect height='20' rx='2.5' width='12' x='6' y='2'/><path d='M12 18h.01'/></svg>
+        <span>Pulsa</span>
+      </a>
+      <a aria-label='ROYSTHEA77' class='rd-footer-center' expr:href='data:blog.homepageUrl'>
+        <span class='rd-footer-rd-pill'>
+          <span class='rd-footer-rd-badge'>
+            <svg aria-label='RD' height='18' viewBox='0 0 36 24' width='22' xmlns='http://www.w3.org/2000/svg'>
+              <text font-family='Arial, Helvetica, sans-serif' font-size='18' font-weight='900' x='2' y='19'>
+                <tspan fill='#dc2626'>R</tspan><tspan fill='#16a34a'>D</tspan>
+              </text>
+            </svg>
+          </span>
+        </span>
+      </a>
+      <a class='rd-footer-link' href='/search'>
+        <svg fill='none' height='21' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='21'><path d='M4 4h16v16H4z'/><path d='M8 8h8M8 12h8M8 16h5'/></svg>
+        <span>Blog</span>
+      </a>
+      <a class='rd-footer-link' href='/p/tentang.html'>
+        <svg fill='none' height='21' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='21'><circle cx='12' cy='8' r='4'/><path d='M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6'/></svg>
+        <span>Akun</span>
+      </a>
+    </div>
+  </nav>
+
+  <script type='text/javascript'>
+  //<![CDATA[
+  (function () {
+    // Dark Mode Toggle
+    var btn = document.getElementById('rdThemeToggle');
+    if (btn) {
+      btn.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark-mode');
+        try { localStorage.setItem('rd_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+    }
+
+    // Blog Feed Random Ticker untuk pita ungu (header-dasi)
+    var el = document.getElementById('rdDasiTicker');
+    if (!el) return;
+    var iconEl = document.getElementById('rdDasiIcon');
+    var titleEl = document.getElementById('rdDasiTitle');
+    var excerptEl = document.getElementById('rdDasiExcerpt');
+    var duration = parseInt(el.getAttribute('data-duration') || '5000', 10);
+
+    function pickIcon(t) {
+      var s = (t || '').toLowerCase();
+      if (/promo|diskon|murah|cashback|hemat/.test(s)) return '\uD83D\uDD25';
+      if (/game|diamond|voucher|top\s?up|ff|mlbb|pubg/.test(s)) return '\uD83C\uDFAE';
+      if (/pulsa|paket|data|kuota|token|listrik|pln/.test(s)) return '\uD83D\uDCF1';
+      if (/tips|cara|panduan|tutorial/.test(s)) return '\uD83D\uDCA1';
+      if (/update|baru|fitur|rilis/.test(s)) return '\uD83D\uDE80';
+      if (/selamat\s?datang|info|pengumuman|penting/.test(s)) return '\uD83D\uDCCC';
+      return '\uD83D\uDCF0';
+    }
+
+    function stripHtml(html) {
+      var d = document.createElement('div');
+      d.innerHTML = html || '';
+      return (d.textContent || d.innerText || '').replace(/\s+/g, ' ').trim();
+    }
+
+    function startTicker(items) {
+      if (!items || !items.length) return;
+      var last = -1, timer = null;
+      function showRandom() {
+        var idx = 0;
+        if (items.length > 1) {
+          do { idx = Math.floor(Math.random() * items.length); } while (idx === last);
+        }
+        last = idx;
+        var it = items[idx];
+        el.classList.add('is-switching');
+        setTimeout(function () {
+          el.href = it.url;
+          el.title = it.title;
+          iconEl.textContent = it.icon;
+          titleEl.textContent = it.title;
+          excerptEl.textContent = it.excerpt;
+          el.classList.remove('is-switching');
+        }, 300);
+      }
+      showRandom();
+      if (items.length > 1) {
+        timer = setInterval(showRandom, duration);
+        el.addEventListener('mouseenter', function () { clearInterval(timer); });
+        el.addEventListener('mouseleave', function () { timer = setInterval(showRandom, duration); });
+      }
+    }
+
+    fetch('/feeds/posts/default?alt=json&max-results=12')
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var entries = (data.feed && data.feed.entry) || [];
+        var items = entries.map(function (entry) {
+          var title = entry.title ? entry.title.$t : 'Artikel';
+          var raw = entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : '');
+          var plain = stripHtml(raw);
+          var excerpt = plain.length > 62 ? plain.slice(0, 62) + '....' : (plain || 'Selamat datang di Roysthea digital....');
+          var link = '/';
+          if (entry.link) {
+            for (var i = 0; i < entry.link.length; i++) {
+              if (entry.link[i].rel === 'alternate') { link = entry.link[i].href; break; }
+            }
+          }
+          return { icon: pickIcon(title), title: title, excerpt: excerpt, url: link };
+        });
+        if (items.length) startTicker(items);
+      })
+      .catch(function () {});
+  })();
+  //]]>
+  </script>
+</body>
+</html>
